@@ -1,4 +1,4 @@
-<svg viewBox="0 0 128 125.67273" width="128" height="125.67273" role="img" aria-label="Form Publisher Plus" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 128 134" width="128" height="134" role="img" aria-label="Form Publisher Plus" xmlns="http://www.w3.org/2000/svg">
   <!-- Antenna with plus badge -->
   <path d="m 100.07273,46.545456 6.98182,-18.618182" stroke="#5746e3" stroke-width="3.5" stroke-linecap="round" fill="none" />
   <circle cx="109.03199" cy="22.528593" r="6.421494" fill="#0f9d58" />
@@ -38,14 +38,10 @@
   <!-- Bottom (output) slot -->
   <rect x="24.436363" y="97.745461" width="79.127274" height="9.3090916" rx="2.3272729" fill="#5746e3" />
 
-  <!-- Back stack: Slides (yellow), Sheets (green), and Docs output page -->
-  <rect x="58.66877" y="115.93377" width="41.647804" height="4.9206257" fill="#0f9d58" />
-  <rect x="27.369177" y="111.60349" width="62.496906" height="4.9206257" fill="#f4b400" />
-  <path d="m 33.745455,101.23637 h 60.509093 v 19.78182 a 4.6545456,4.6545456 0 0 1 -4.654546,4.65454 H 38.400001 a 4.6545456,4.6545456 0 0 1 -4.654546,-4.65454 z" fill="#e0e2fc" />
-  <rect x="40.727272" y="107.05455" width="41.890911" height="2.909091" rx="1.4545455" fill="#64afff" />
-  <rect x="40.727272" y="112.87273" width="32.581818" height="2.909091" rx="1.4545455" fill="#64afff" />
-  <rect x="40.727272" y="118.69091" width="23.272728" height="2.909091" rx="1.4545455" fill="#64afff" />
+  <!-- Plain white output page with folded corner -->
+  <path d="M 36.072728,99.5 H 91.927275 V 121.36364 L 80.290911,133 H 40.727274 A 4.6545456,4.6545456 0 0 1 36.072728,128.34545 Z" fill="#ffffff" stroke="#d0d5dd" stroke-width="0.9" stroke-linejoin="round" />
+  <path d="M 80.290911,133 V 126.01818 A 4.6545456,4.6545456 0 0 1 84.945457,121.36364 H 91.927275 Z" fill="#e2e8f0" />
 
-  <!-- Straight lip over the page top so it emerges from the slot -->
+  <!-- Straight lip over the page top so it emerges cleanly from the slot -->
   <rect x="24.436363" y="97.745461" width="79.127274" height="4.6545458" rx="2.3272729" fill="#5746e3" />
 </svg>
