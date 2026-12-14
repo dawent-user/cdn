@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Slides Toolbox icon">
+  <defs>
+    <linearGradient id="toolboxBodyGrad" x1="20" y1="28" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFDB0F" />
+      <stop offset="52%" stop-color="#FEC700" />
+      <stop offset="100%" stop-color="#FFBE00" />
+    </linearGradient>
+    <linearGradient id="toolboxAccentWash" x1="76" y1="74" x2="116" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFBE00" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FFA8E3" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="toolboxTopGlow" x1="24" y1="24" x2="64" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF549" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFBE00" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="64" y1="14" x2="64" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEC700" />
+      <stop offset="100%" stop-color="#FFBE00" />
+    </linearGradient>
+    <linearGradient id="tileAccentGrad" x1="66" y1="73" x2="96" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFBE00" />
+      <stop offset="100%" stop-color="#FFA8E3" />
+    </linearGradient>
+    <clipPath id="toolboxBodyClip">
+      <rect x="14" y="28" width="100" height="84" rx="14" />
+    </clipPath>
+  </defs>
+
+  <!-- Toolbox handle with transparent inner cutout -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M52 14C46.477 14 42 18.477 42 24V32H50V24C50 22.895 50.895 22 52 22H76C77.105 22 78 22.895 78 24V32H86V24C86 18.477 81.523 14 76 14H52Z"
+    fill="url(#handleGrad)"
+  />
+
+  <!-- Main Slides Toolbox body -->
+  <g clip-path="url(#toolboxBodyClip)">
+    <rect x="14" y="28" width="100" height="84" rx="14" fill="url(#toolboxBodyGrad)" />
+    <rect x="14" y="28" width="100" height="84" rx="14" fill="url(#toolboxTopGlow)" />
+    <rect x="14" y="28" width="100" height="84" rx="14" fill="url(#toolboxAccentWash)" />
+
+    <!-- Subtle lower-half depth plane -->
+    <path
+      d="M14 72H114V98C114 105.732 107.732 112 100 112H28C20.268 112 14 105.732 14 98V72Z"
+      fill="#FFBE00"
+      fill-opacity="0.55"
+    />
+
+    <!-- Crisp top-edge highlight -->
+    <path
+      d="M28 28H100C107.732 28 114 34.268 114 42V43.8C114 36.068 107.732 29.8 100 29.8H28C20.268 29.8 14 36.068 14 43.8V42C14 34.268 20.268 28 28 28Z"
+      fill="#FFF549"
+      fill-opacity="0.9"
+    />
+
+    <!-- Bottom-edge rim -->
+    <path
+      d="M28 112H100C107.732 112 114 105.732 114 98V96C114 103.732 107.732 110 100 110H28C20.268 110 14 103.732 14 96V98C14 105.732 20.268 112 28 112Z"
+      fill="#FFBE00"
+    />
+  </g>
+
+  <!-- Toolbox clasp accent -->
+  <rect x="56" y="32" width="16" height="5" rx="2.5" fill="#FFBE00" />
+
+  <!-- Inner crisp white slide canvas -->
+  <rect x="26" y="42" width="76" height="56" rx="8" fill="#FFFFFF" />
+
+  <!-- Layout blocks inside slide canvas -->
+  <rect x="34" y="50" width="26" height="40" rx="5" fill="#FFDB0F" />
+  <rect x="66" y="50" width="28" height="17" rx="5" fill="#FEC700" />
+  <rect x="66" y="73" width="28" height="17" rx="5" fill="url(#tileAccentGrad)" />
+</svg>
